@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.dueck.flux.zeitreiseagentur",
-        "sha256_cert_fingerprints": ["F8:0D:E4:E7:A0:B4:66:EF:E5:E2:8A:14:2A:19:B6:05:C3:A4:58:6D:D3:BA:5D:00:B9:26:3F:31:84:7C:B0:0C"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.dueck.flux.zeitreiseagentur",
+    "sha256_cert_fingerprints": [
+      "E6:1B:1A:0F:F3:35:AB:65:1F:03:04:48:5C:BC:0B:D7:47:D6:2A:9C:FE:6F:1F:33:C1:CD:66:48:76:F5:FF:04",
+      "F8:0D:E4:E7:A0:B4:66:EF:E5:E2:8A:14:2A:19:B6:05:C3:A4:58:6D:D3:BA:5D:00:B9:26:3F:31:84:7C:B0:0C"
+    ]
+  }
+}]
